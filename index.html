@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MacShawa — Шаверма в Санкт-Петербурге</title>
+  <script src="https://tailwindcss.com"></script>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body { font-family: 'Onest', sans-serif; background: #f9f9e8; color: #24362e; }
+    h1, h2, h3 { font-family: 'Unbounded', sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen">
+
+  <div class="sticky top-0 z-40 border-b border-[#24362e]/10 bg-[#fefefb]/90 backdrop-blur">
+    <div class="mx-auto flex h-20 max-w-6xl items-center justify-between px-5">
+      <a href="#" class="flex items-center gap-3">
+        <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#f5c14b] text-lg font-bold">M</span>
+        <div>
+          <div class="text-sm font-bold uppercase tracking-widest">MacShawa</div>
+          <div class="text-[10px] uppercase tracking-wider opacity-60">Georgian Shawarma</div>
+        </div>
+      </a>
+      <div class="hidden gap-7 text-sm font-medium md:flex">
+        <a href="#loyalty" class="hover:text-[#c9a227]">Карта лояльности</a>
+        <a href="#combo" class="hover:text-[#c9a227]">Комбо</a>
+        <a href="#menu" class="hover:text-[#c9a227]">Меню</a>
+        <a href="#contacts" class="hover:text-[#c9a227]">Контакты</a>
+      </div>
+      <a href="tel:+79818181000" class="rounded-full bg-[#24362e] px-4 py-2 text-xs font-semibold text-[#f9f9e8]">+7 (981) 81-81-000</a>
+    </div>
+  </div>
+
+  <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 md:grid-cols-2 md:py-20">
+    <div>
+      <span class="inline-block rounded-full bg-[#24362e] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-widest text-[#f9f9e8]">Georgian Shawarma</span>
+      <h1 class="mt-4 text-4xl leading-tight sm:text-5xl">Вкусная шаверма в Санкт-Петербурге</h1>
+      <p class="mt-4 text-base opacity-80">Уличная еда, шаурма, бургеры, авторские соусы и быстрая доставка в течение 30 минут.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#menu" class="rounded-full bg-[#f5c14b] px-7 py-3.5 text-sm font-semibold">Смотреть меню</a>
+        <a href="tel:+79818181000" class="rounded-full border border-[#24362e]/30 px-7 py-3.5 text-sm font-semibold">Заказать доставку</a>
+      </div>
+      <div class="mt-8 flex flex-wrap gap-6 text-sm opacity-80">
+        <span>Ломоносова 24</span>
+        <span>Пн–Вс: 11:00–23:00</span>
+      </div>
+    </div>
+    <img src="https://unsplash.com" alt="Шаверма MacShawa" class="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl">
+  </div>
+
+  <div id="loyalty" class="mx-auto max-w-6xl px-5 pb-16">
+    <div class="grid items-center gap-8 rounded-3xl border border-[#24362e]/10 bg-[#fefefb] p-8 md:grid-cols-2">
+      <div>
+        <h2 class="text-2xl sm:text-3xl">Карта лояльности</h2>
+        <p class="mt-2 text-base opacity-80"><span class="text-2xl font-bold text-[#c9a227]">300</span> приветственных баллов при первом заказе</p>
+        <div class="mt-6 grid grid-cols-3 gap-3">
+          <div class="rounded-2xl bg-[#f9f9e8] p-4"><div class="text-xl font-bold text-[#c9a227]">-5%</div><div class="text-xs opacity-70">1 уровень</div></div>
+          <div class="rounded-2xl bg-[#f9f9e8] p-4"><div class="text-xl font-bold text-[#c9a227]">-10%</div><div class="text-xs opacity-70">2 уровень</div></div>
+          <div class="rounded-2xl bg-[#f9f9e8] p-4"><div class="text-xl font-bold text-[#c9a227]">-15%</div><div class="text-xs opacity-70">максимум</div></div>
+        </div>
+      </div>
+      <img src="https://unsplash.com" alt="Блюда MacShawa" class="aspect-[4/3] w-full rounded-2xl object-cover shadow-md">
+    </div>
+  </div>
+
+  <div id="combo" class="mx-auto max-w-6xl px-5 pb-16">
+    <h2 class="text-3xl">Комбо-наборы</h2>
+    <p class="mt-2 text-sm opacity-75">Шаверма, картофель и напиток в одном выгодном наборе.</p>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-6"><div class="flex justify-between"><h3 class="text-lg">Комбо 1</h3><span class="rounded-full bg-[#f5c14b]/30 px-2.5 py-1 text-xs font-bold">XL</span></div><div class="mt-6 text-2xl font-bold">610 ₽</div></div>
+      <div class="rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-6"><div class="flex justify-between"><h3 class="text-lg">Комбо 2</h3><span class="rounded-full bg-[#f5c14b]/30 px-2.5 py-1 text-xs font-bold">XL</span></div><div class="mt-6 text-2xl font-bold">680 ₽</div></div>
+      <div class="rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-6"><div class="flex justify-between"><h3 class="text-lg">Комбо 3</h3><span class="rounded-full bg-[#f5c14b]/30 px-2.5 py-1 text-xs font-bold">XL</span></div><div class="mt-6 text-2xl font-bold">570 ₽</div></div>
+      <div class="rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-6"><div class="flex justify-between"><h3 class="text-lg">Комбо 4</h3><span class="rounded-full bg-[#f5c14b]/30 px-2.5 py-1 text-xs font-bold">XL</span></div><div class="mt-6 text-2xl font-bold">630 ₽</div></div>
+      <div class="rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-6"><div class="flex justify-between"><h3 class="text-lg">Комбо 5</h3><span class="rounded-full bg-[#f5c14b]/30 px-2.5 py-1 text-xs font-bold">XL</span></div><div class="mt-6 text-2xl font-bold">520 ₽</div></div>
+      <div class="rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-6"><div class="flex justify-between"><h3 class="text-lg">Комбо 6</h3><span class="rounded-full bg-[#f5c14b]/30 px-2.5 py-1 text-xs font-bold">XL</span></div><div class="mt-6 text-2xl font-bold">670 ₽</div></div>
+    </div>
+  </div>
+
+  <div id="menu" class="mx-auto max-w-6xl px-5 pb-16">
+    <h2 class="text-3xl">Основное меню</h2>
+    <div class="mt-6 grid gap-4 md:grid-cols-2">
+      <div class="flex items-center justify-between rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-5"><div><h3 class="text-base">Шаверма XL</h3><p class="text-xs opacity-70">с курой или со свининой</p></div><span class="text-lg font-bold">370 ₽</span></div>
+      <div class="flex items-center justify-between rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-5"><div><h3 class="text-base">Шаверма в пите</h3><p class="text-xs opacity-70">с курой или со свининой</p></div><span class="text-lg font-bold">290 ₽</span></div>
+      <div class="flex items-center justify-between rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-5"><div><h3 class="text-base">Шаверма на тарелке</h3><p class="text-xs opacity-70">с курой или со свининой</p></div><span class="text-lg font-bold">380 ₽</span></div>
+      <div class="flex items-center justify-between rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-5"><div><h3 class="text-base">Мак Шаверма XL</h3><p class="text-xs opacity-70">с сочной говядиной</p></div><span class="text-lg font-bold">590 ₽</span></div>
+      <div class="flex items-center justify-between rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-5"><div><h3 class="text-base">Картофель Фри</h3><p class="text-xs opacity-70">стандартная порция</p></div><span class="text-lg font-bold">150 ₽</span></div>
+      <div class="flex items-center justify-between rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-5"><div><h3 class="text-base">Батат Фри</h3><p class="text-xs opacity-70">хрустящая порция</p></div><span class="text-lg font-bold">220 ₽</span></div>
+    </div>
+
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      <div class="rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-6">
+        <h3 class="text-xl">Напитки</h3>
+        <div class="mt-4 divide-y divide-[#24362e]/10 text-sm">
+          <div class="flex justify-between py-2"><span>Кока-Кола (300 мл)</span><b>250 ₽</b></div>
+          <div class="flex justify-between py-2"><span>Кола (300 мл)</span><b>90 ₽</b></div>
+          <div class="flex justify-between py-2"><span>Натахтари (300 мл)</span><b>250 ₽</b></div>
+          <div class="flex justify-between py-2"><span>Adrenaline (330 мл / 250 мл)</span><b>200 ₽ / 150 ₽</b></div>
+          <div class="flex justify-between py-2"><span>Апельсин / Лимон (300 мл)</span><b>90 ₽</b></div>
+          <div class="flex justify-between py-2"><span>Вода (300 мл)</span><b>70 ₽</b></div>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-[#24362e]/10 bg-[#fefefb] p-6">
+        <h3 class="text-xl">Кофе и чай</h3>
+        <div class="mt-4 divide-y divide-[#24362e]/10 text-sm">
+          <div class="flex justify-between py-2"><span>Американо (300 мл)</span><b>130 ₽</b></div>
+          <div class="flex justify-between py-2"><span>Капучино (300 мл)</span><b>160 ₽</b></div>
+          <div class="flex justify-between py-2"><span>Латте (300 мл)</span><b>160 ₽</b></div>
+          <div class="flex justify-between py-2"><span>Чай (300 мл)</span><b>90 ₽</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="contacts" class="border-t border-[#24362e]/10 bg-[#fefefb] py-16">
+    <div class="mx-auto grid max-w-6xl items-center gap-8 px-5 md:grid-cols-2">
+      <div>
+        <h2 class="text-3xl">Контакты</h2>
+        <div class="mt-6 space-y-3 text-base">
+          <div>Адрес: Санкт-Петербург, Ломоносова 24</div>
+          <div>Время работы: Пн–Вс 11:00–23:00</div>
+          <div>Телефон: <a href="tel:+79818181000" class="font-bold underline">+7 (981) 81-81-000</a></div>
+          <div>Почта: macshawa@ya.ru</div>
+        </div>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="tel:+79818181000" class="rounded-full bg-[#24362e] px-6 py-2.5 text-sm font-semibold text-[#f9f9e8]">Позвонить нам</a>
+        </div>
+      </div>
+MacShawa
+ООО «Макшава» | ИНН: 7840109831 | Ломоносова 24
+
+© MacShawa. Все права защищены
+</div></div></body></html>
